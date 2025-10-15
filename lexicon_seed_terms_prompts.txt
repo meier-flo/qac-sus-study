@@ -1,0 +1,7 @@
+GPT5 prompts for generating intent categories and seed terms:
+
+sustainable intent seed terms prompt:
+I want to identify green intent queries in product search logs. I want to use a lexcion based approach. Give me first-pass structured lexicon of green-intent terms, organized by semantic categories
+
+Consumption accelerator seed terms prompt:
+Instead of a list of keywords that signalise green intent give me a list of keywords that people could use in product search that are unsustainable
